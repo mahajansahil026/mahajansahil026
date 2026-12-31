@@ -1,6 +1,12 @@
 # Sahil Ashish Mahajan
 
-I build multilingual AI assistants and movie recommenders. I use Python, TypeScript and SQL to test how they handle ambiguous requests and limited data.
+I build AI assistants, recommender systems and churn models with Python, TypeScript and SQL. My projects explore what happens when a model has limited information or a team can act on only a few predictions.
+
+## [Pennant](https://github.com/mahajansahil026/pennant-retention) · Predictive analytics
+
+**If a fitness team can contact 25 subscribers every Friday, who should make the list?** In a four-week replay on fictional data, logistic regression identified **15 of 17 people who cancelled**. A rule based on declining workouts found **7 of 17** at the same budget.
+
+[Try three contact budgets](https://mahajansahil026.github.io/pennant-retention/#results) · [Watch the walkthrough](https://mahajansahil026.github.io/pennant-retention/demo.mp4) · [Compare the models](https://github.com/mahajansahil026/pennant-retention#what-the-model-found)
 
 ## [Twiggy Genie](https://github.com/mahajansahil026/twiggy-genie) · Applied AI
 
